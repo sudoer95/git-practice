@@ -1,4 +1,4 @@
 def greet():
-    return "Hello, team"
+    return "Hello world!"
 
 print(greet())
